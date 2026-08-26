@@ -1,0 +1,8 @@
+{
+  "name": "메가존클라우드 부트캠프(이원우)-AI에이전트",
+  "description": "Imported from GitHub: dvdkkk/megazone-ai-01",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
